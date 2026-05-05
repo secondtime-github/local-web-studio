@@ -1,0 +1,12 @@
+---
+import Layout from '../layouts/Layout.astro';
+import HomePage from '../components/HomePage';
+---
+
+<Layout
+  title="飲食店の小さなWeb制作 - 静的な1ページ制作サービス"
+  description="近所の飲食店、小料理店、定食店向けに、メニュー、営業時間、住所、SNSリンクをまとめた静的な1ページWebサイトを制作します。"
+  canonicalPath="/"
+>
+  <HomePage client:load />
+</Layout>
